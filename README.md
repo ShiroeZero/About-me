@@ -30,3 +30,6 @@ Download atau clone repository, lalu buka `index.html` dengan browser. Tidak per
 Terinspirasi secara umum oleh kontras, siluet, dan motif organik/geometris yang ditemukan dalam karya NanoMortis. Ilustrasi SVG pada website dibuat baru untuk proyek ini, bukan mengambil karya seniman tersebut.
 
 Tidak ada framework, database, pelacak, atau aset pihak ketiga yang wajib dimuat.
+
+## Publikasi
+Situs menggunakan branch main dan GitHub Pages.
